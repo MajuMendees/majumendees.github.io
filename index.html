@@ -137,6 +137,10 @@ document.addEventListener('keydown', event => {
 });
 matchMedia('(max-width: 840px)').addEventListener('change', () => setMenu(false));
 
+articles.unshift(
+  ["Vôlei", "Brasília Vôlei sofre virada do Pinheiros e amarga sétima derrota consecutiva na Superliga Feminina", "https://dfesportes.com/brasilia-volei-sofre-virada-do-pinheiros-e-amarga-setima-derrota-consecutiva-na-superliga-feminina/", "https://dfesportes.com/wp-content/uploads/2026/11/Brasilia-Volei-x-Pinheiros-1.jpg", "2026-11-25"],
+  ["Futebol", "Copinha 2027: Brasiliense, Sobradinho e Canaã conhecem adversários na competição", "https://dfesportes.com/copinha-2027-brasiliense-sobradinho-e-canaa-conhecem-adversarios-na-competicao/", "https://dfesportes.com/wp-content/uploads/2026/11/Arte-Copinha.png", "2026-11-24"]
+);
 const search = document.querySelector('#search');
 const grid = document.querySelector('#articles');
 const count = document.querySelector('#count');
